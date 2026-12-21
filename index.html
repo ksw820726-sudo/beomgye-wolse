@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>범계·평촌 아파트 월세 | 소형 평수·소형 단지 포함 (2026-12-21)</title>
+<meta name="description" content="안양 범계·평촌(동안구) 아파트 월세 30개 단지 78건 — 소형 평수·소형 단지 포함, 2026-12-21 네이버페이 부동산 기준">
+<meta property="og:title" content="범계·평촌 아파트 월세 (소형 평수·소형 단지 포함)">
+<meta property="og:description" content="30개 단지 78건 · 2026-12-21 네이버페이 부동산 기준 · 보증금/월세·입주일·관리비·옵션 한눈에 보기">
+<meta name="theme-color" content="#123a5c">
+<style>
+:root{
+  --bg:#f2f5f8; --card:#ffffff; --ink:#14283b; --sub:#5b7186; --line:#e3e9f0;
+  --brand:#12466e; --brand2:#1c6ea4; --rent:#d9480f; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  -webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,#0f3555 0%,#145a86 60%,#1c7a9e 100%);color:#fff;padding:26px 0 36px}
+.hero .eyebrow{margin:0 0 6px;font-size:12.5px;letter-spacing:.02em;opacity:.88;font-weight:600}
+.hero h1{margin:0;font-size:26px;letter-spacing:-.02em;line-height:1.25}
+.hero .sub{margin:8px 0 0;font-size:14.5px;opacity:.96}
+.hero .sub strong{font-weight:700}
+.hero .stamp{display:inline-block;margin:12px 0 0;padding:4px 11px;font-size:12px;font-weight:600;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);border-radius:999px}
+.panel{background:var(--card);border-radius:var(--radius);margin-top:-18px;position:relative;
+  padding:14px 14px 12px;box-shadow:0 8px 24px rgba(16,44,68,.10);border:1px solid var(--line)}
+.searchbox{display:flex;align-items:center;gap:8px;background:#f5f8fb;border:1px solid var(--line);
+  border-radius:12px;padding:0 10px;height:44px}
+.searchbox:focus-within{border-color:var(--brand2);box-shadow:0 0 0 3px rgba(28,110,164,.12)}
+.searchbox svg{flex:none;width:18px;height:18px;color:#7a8ea1}
+.searchbox input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:15px;
+  color:var(--ink);height:100%;font-family:inherit;-webkit-appearance:none;appearance:none}
+.searchbox input::-webkit-search-cancel-button{-webkit-appearance:none}
+.clear-q{flex:none;border:0;background:#dce5ee;color:#3d556b;width:24px;height:24px;border-radius:50%;
+  font-size:15px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none;-ms-overflow-style:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;white-space:nowrap;border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:999px;cursor:pointer;font-family:inherit;line-height:1.2}
+.tab .cnt{font-size:11.5px;font-weight:600;opacity:.55;margin-left:1px}
+.tab.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tab.is-active .cnt{opacity:.85}
+.chips-row{display:flex;align-items:center;gap:8px;padding-top:8px}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;white-space:nowrap;font-family:inherit;font-size:13px;font-weight:600;padding:7px 12px;
+  border-radius:999px;border:1px solid var(--line);background:#fff;color:#2b4257;cursor:pointer;line-height:1.2}
+.chip .cnt{font-size:11px;opacity:.55;margin-left:1px}
+.chip.is-active{background:#eaf4fb;border-color:#7fb2d8;color:#0f4c75}
+.chip[data-feat="즉시입주"].is-active{background:#e7f6ef;border-color:#8fd3b8;color:#0b6b4a}
+.chip[data-feat="단기임대"].is-active{background:#eef0ff;border-color:#aab4f2;color:#3543b8}
+.chip[data-feat="올수리"].is-active{background:#fff3e0;border-color:#f0b26b;color:#9c4505}
+.chip[data-feat="신축"].is-active{background:#fdecef;border-color:#ee9fb1;color:#a8133a}
+.reset{flex:none;border:0;background:none;color:var(--sub);font-size:12.5px;text-decoration:underline;
+  padding:6px 2px;cursor:pointer;font-family:inherit}
+.resultbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 2px 10px;flex-wrap:wrap}
+.summary{margin:0;font-size:13px;color:var(--sub);flex:1 1 auto;min-width:180px}
+.summary b{color:var(--ink);font-size:14px}
+.summary .hint{display:block;font-size:11.5px;color:#7a8da0;margin-top:2px}
+.sortwrap{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--sub);white-space:nowrap}
+.sortwrap select{font-family:inherit;font-size:13px;font-weight:600;color:var(--ink);border:1px solid var(--line);
+  background:#fff;border-radius:10px;padding:6px 8px;max-width:100%}
+.list{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.list{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 12px;
+  box-shadow:0 2px 8px rgba(16,44,68,.05);display:flex;flex-direction:column}
+.card-head{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.cname{margin:0;font-size:17.5px;letter-spacing:-.01em;line-height:1.3}
+.cmeta{margin:2px 0 0;font-size:12.5px;color:var(--sub)}
+.tag{flex:none;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#eef2f6;
+  color:#48607a;white-space:nowrap}
+.specs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.spec{font-size:12.5px;color:#33495e;background:#f3f6f9;padding:3px 8px;border-radius:8px}
+.spec b{font-weight:700}
+.price{display:flex;align-items:flex-end;gap:10px;margin:12px 0 2px;padding:10px 12px;background:#f7fafc;
+  border:1px solid #e6eef5;border-radius:12px}
+.pitem{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.pitem span{font-size:11.5px;color:var(--sub);font-weight:600}
+.pitem b{font-size:21px;letter-spacing:-.02em;color:#12324c;font-weight:800;white-space:nowrap}
+.pitem b.rent{color:var(--rent)}
+.psep{font-size:18px;color:#a9b8c6;font-weight:600;padding-bottom:2px;line-height:1}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid transparent}
+.b-move{background:#e7f6ef;color:#0b6b4a;border-color:#b7e0cd}
+.b-short{background:#eef0ff;color:#3b4bc8;border-color:#c9cffb}
+.b-repair{background:#fff3e0;color:#a1490a;border-color:#f6cb93}
+.b-new{background:#fdecef;color:#b3163b;border-color:#f4b6c4}
+.rows{margin:10px 0 0;border-top:1px dashed var(--line);padding-top:8px;font-size:13px}
+.rows>div{display:flex;gap:8px;padding:3px 0}
+.rows dt{flex:none;width:44px;color:var(--sub);font-weight:600;font-size:12px;padding-top:1px}
+.rows dd{margin:0;flex:1;color:#263b4f;word-break:keep-all;overflow-wrap:anywhere}
+.naver{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:4px;height:42px;
+  border-radius:11px;background:#eef5fa;border:1px solid #cfe0ee;color:#0f4c75;font-weight:700;font-size:13.5px;
+  text-decoration:none}
+.naver:active{background:#e0edf7}
+.empty{margin:18px 0;padding:28px 16px;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--sub);font-size:14px}
+.empty p{margin:4px 0}
+.empty strong{color:var(--ink)}
+.empty-reset{margin-top:12px;border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;
+  font-size:13.5px;padding:10px 18px;cursor:pointer;font-family:inherit}
+.foot{margin:22px 2px 44px;font-size:12px;color:var(--sub);line-height:1.65}
+.foot p{margin:6px 0}
+.foot b{color:#3c556c}
+.to-top{position:fixed;right:14px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;box-shadow:0 4px 14px rgba(16,44,68,.18);font-size:18px;font-weight:700;color:var(--brand);
+  cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:10}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">안양 동안구 · 범계역·평촌역 일대</p>
+    <h1>범계·평촌 아파트 월세</h1>
+    <p class="sub">소형 평수·소형 단지 포함 <strong>30개 단지 · 78건</strong></p>
+    <p class="stamp">2026-12-21 기준 · 네이버페이 부동산</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-label="검색과 필터">
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21" stroke-linecap="round"></line></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search"
+             placeholder="단지명·동 검색 (예: 목련, 305동, 관양동)" aria-label="단지명·동 검색">
+      <button type="button" id="clearQ" class="clear-q" aria-label="검색어 지우기" hidden>×</button>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="보증금 구간">
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-range="all">전체 <span class="cnt" data-count="all"></span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-range="le5000">5천만 이하 <span class="cnt" data-count="le5000"></span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-range="mid1">5천만~1.5억 <span class="cnt" data-count="mid1"></span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-range="mid2">1.5억~3억 <span class="cnt" data-count="mid2"></span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-range="ge30000">3억 이상 <span class="cnt" data-count="ge30000"></span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-range="small">소형·나홀로 단지 <span class="cnt" data-count="small"></span></button>
+    </div>
+
+    <div class="chips-row">
+      <div class="chips" role="group" aria-label="특징 필터">
+        <button type="button" class="chip" data-feat="즉시입주" aria-pressed="false">즉시입주 <span class="cnt" data-count="즉시입주"></span></button>
+        <button type="button" class="chip" data-feat="단기임대" aria-pressed="false">단기임대 <span class="cnt" data-count="단기임대"></span></button>
+        <button type="button" class="chip" data-feat="올수리" aria-pressed="false">올수리 <span class="cnt" data-count="올수리"></span></button>
+        <button type="button" class="chip" data-feat="신축" aria-pressed="false">신축(2020~) <span class="cnt" data-count="신축"></span></button>
+      </div>
+      <button type="button" id="resetAll" class="reset">초기화</button>
+    </div>
+  </section>
+
+  <div class="resultbar">
+    <p id="summary" class="summary" aria-live="polite"></p>
+    <label class="sortwrap">정렬
+      <select id="sort" aria-label="정렬 기준">
+        <option value="rent-asc">월세 낮은순</option>
+        <option value="dep-asc">보증금 낮은순</option>
+        <option value="area-desc">전용면적 넓은순</option>
+        <option value="area-asc">전용면적 작은순</option>
+      </select>
+    </label>
+  </div>
+
+  <section id="list" class="list" aria-label="매물 목록"></section>
+  <div id="empty" class="empty" hidden>
+    <p><strong>조건에 맞는 매물이 없어요.</strong></p>
+    <p>검색어나 필터를 조정해 보세요.</p>
+    <button type="button" id="emptyReset" class="empty-reset">필터 초기화</button>
+  </div>
+
+  <footer class="foot">
+    <p><b>기준</b> 2026-12-21 13시경 네이버페이 부동산(new.land.naver.com) 화면 확인값입니다. 매물별 확인일은 26.11.23~26.12.21로 다를 수 있고, 매물은 수시로 삭제되거나 가격이 변동될 수 있어요.</p>
+    <p><b>소형·나홀로 단지</b> 전용면적 45㎡ 이하(소형 평수) 또는 세대수 300세대 이하(소형·나홀로 단지) 기준이며, 해당 매물에 표시했습니다.</p>
+    <p><b>참고</b> 비산수풀채는 도시형 생활주택(민간임대), 부림 1동은 엘리베이터가 없는 계단식(5층)입니다. 「네이버페이 부동산 보기」를 누르면 해당 단지 페이지로 이동합니다.</p>
+    <p>본 페이지는 정보 제공용이며 중개·계약의 당사자가 아닙니다.</p>
+  </footer>
+</main>
+
+<button type="button" id="top" class="to-top" aria-label="맨 위로" hidden>↑</button>
+
+<script>
+const DATA = [{"k":"목련3단지","no":3022,"loc":"호계동","yr":1992,"hh":902,"dong":"305동","area":"56/41","ex":41,"fl":"14/14층","dr":"남향","dep":2000,"rent":90,"mv":"1월 입주","ft":"범계초역세권 · 내부수리 깔끔 · 에어컨 포함","bd":["올수리"]},{"k":"목련2단지","no":3015,"loc":"호계동","yr":1992,"hh":994,"dong":"204동","area":"46/34","ex":34,"fl":"6/15층","dr":"남동향","dep":2000,"rent":110,"mv":"입주 협의","ft":"특올수리 · 범계초역세권","bd":["올수리"]},{"k":"목련2단지","no":3015,"loc":"호계동","yr":1992,"hh":994,"dong":"201동","area":"46/34","ex":34,"fl":"11/14층","dr":"서향","dep":10000,"rent":70,"mv":"빠른 입주 가능","ft":"수리 · 범계역 초역세권 · 빠른입주 가능","bd":["즉시입주","올수리"]},{"k":"목련2단지","no":3015,"loc":"호계동","yr":1992,"hh":994,"dong":"203동","area":"77/58","ex":58,"fl":"15/15층","dr":"남동향","dep":30000,"rent":50,"mv":"하시 입주","ft":"내부 올수리 · 범계초역세권 · 1억/150만원도 가능","bd":["올수리"]},{"k":"목련2단지","no":3015,"loc":"호계동","yr":1992,"hh":994,"dong":"206동","area":"77/58","ex":58,"fl":"3/15층","dr":"남향","dep":10000,"rent":150,"mv":"입주 협의","ft":"내부수리 · 범계역세권 · 학군 굿 · 보증금 2억/월세 100만원도 가능","bd":["올수리"]},{"k":"목련5단지","no":3023,"loc":"호계동","yr":1993,"hh":683,"dong":"502동","area":"54/41","ex":41,"fl":"6/13층","dr":"남동향","dep":13000,"rent":65,"mv":"2027년 3월 중 협의 (3/16 이전 조정 가능)","ft":"로얄동 · 내부수리 깨끗 · 생활편리 · 채광 좋음","bd":["올수리"]},{"k":"한마음1단지","no":2042,"loc":"호계동","yr":1999,"hh":644,"dong":"104동","area":"80/59","ex":59,"fl":"고/27층","dr":"남동향","dep":5000,"rent":150,"mv":"입주 협의","ft":"4호선 역세권 · 채광 좋은 남향 · 깨끗","bd":[]},{"k":"은하수(신성)","no":1468,"loc":"비산동","yr":1992,"hh":508,"dong":"303동","area":"104/84","ex":84,"fl":"6·중/12층","dr":"남서향","dep":20000,"rent":180,"mv":"2027년 2월 중순 이후 입주 협의","ft":"올수리 · 안쪽 조용한 동 · 범계역·대형백화점 도보 7분 · 초중고 인접","bd":["올수리"]},{"k":"은하수(신성)","no":1468,"loc":"비산동","yr":1992,"hh":508,"dong":"307동","area":"104/84","ex":84,"fl":"중/18층","dr":"남향","dep":45000,"rent":80,"mv":"입주일자 협의","ft":"깨끗함 · 초중고 가까움","bd":[]},{"k":"한양수자인평촌리버뷰","no":126337,"loc":"비산동","yr":2021,"hh":304,"dong":"102동","area":"84B/59","ex":59,"fl":"4/29층","dr":"남동향","dep":40000,"rent":60,"mv":"빠른 이사 또는 2027년 2월 초 입주 협의","ft":"반전세 또는 전세(5.5억) 가능 · 시스템에어컨 3대 · 빌트인 냉장고","bd":["신축"]},{"k":"한양수자인평촌리버뷰","no":126337,"loc":"비산동","yr":2021,"hh":304,"dong":"102동","area":"84B/59","ex":59,"fl":"4/29층","dr":"남동향","dep":40000,"rent":80,"mv":"2027년 2월 입주","ft":"신축 · 반전세 또는 전세 6억 가능","bd":["신축"]},{"k":"관악(동성·현대·청구)","no":3076,"loc":"비산동","yr":1992,"hh":1800,"dong":"136동","area":"105C/84","ex":84,"fl":"19/20층","dr":"남서향","dep":42000,"rent":50,"mv":"2027년 2월 15일 이후 협의","ft":"집주인 거주 · 내부 컨디션 좋음 · 앞뒤 확트인 전망 · 햇볕 잘 드는 집","bd":[]},{"k":"관악(동성·현대·청구)","no":3076,"loc":"비산동","yr":1992,"hh":1800,"dong":"115동","area":"105B/84","ex":84,"fl":"16/26층","dr":"남서향","dep":42000,"rent":50,"mv":"2027년 4월 중순 협의","ft":"샷시 포함 올수리","bd":["올수리"]},{"k":"관악(동성·현대·청구)","no":3076,"loc":"비산동","yr":1992,"hh":1800,"dong":"115동","area":"105B/84","ex":84,"fl":"중/26층","dr":"남서향","dep":42000,"rent":60,"mv":"입주 협의","ft":"샷시 포함 올수리 · 전망 굿","bd":["올수리"]},{"k":"평촌래미안푸르지오","no":126060,"loc":"비산동","yr":2022,"hh":1199,"dong":"108동","area":"115B/84","ex":84,"fl":"저/37층","dr":"남동·남서향","dep":50000,"rent":130,"mv":"2027년 2월 말 협의","ft":"학의천뷰 · 에어컨 2대 · 김치냉장고 · 붙박이장 2 · 줄눈 등 관리 잘된 집","bd":["신축"]},{"k":"향촌현대5차","no":1482,"loc":"평촌동","yr":1993,"hh":780,"dong":"109동","area":"75/59","ex":59,"fl":"3/10층","dr":"남서·남동향","dep":50000,"rent":39,"rtxt":"39~40만","mv":"빠른 입주 가능 (날짜 협의)","ft":"전체 올수리 · 샷시 교체 · 확장 · 평촌초·평촌중 학군 · 평촌역 도보","bd":["즉시입주","올수리"]},{"k":"향촌현대5차","no":1482,"loc":"평촌동","yr":1993,"hh":780,"dong":"103동","area":"105/84","ex":84,"fl":"5/25층","dr":"남동향","dep":47000,"rent":140,"mv":"입주 협의","ft":"샷시 포함 올수리 · 거실·방 확장 · 장기거주 · 융자 없음 · 전망 좋은 집","bd":["올수리"]},{"k":"향촌현대5차","no":1482,"loc":"평촌동","yr":1993,"hh":780,"dong":"102동","area":"105/84","ex":84,"fl":"중·저/25층","dr":"남향","dep":60000,"rent":85,"mv":"입주 협의","ft":"샷시 포함 올수리 · 로얄동·로얄층 · 초중 인접 · 학원가·평촌역 도보","bd":["올수리"]},{"k":"공작성일","no":1462,"loc":"관양동","yr":1993,"hh":750,"dong":"202동","area":"76.83/59.64","ex":59.64,"fl":"저/10층","dr":"남향","dep":20000,"rent":120,"mv":"즉시입주 협의가능","fee":"23만원","ft":"샷시 포함 특올수리 · 방3/욕실1 · 계단식 · 지역난방(열병합) · 주차 460대(0.61) · 최초 100만→120만(12/11)","bd":["즉시입주","올수리"]},{"k":"공작성일","no":1462,"loc":"관양동","yr":1993,"hh":750,"dong":"201동","area":"55/39","ex":39,"fl":"5/10층","dr":"동향","dep":3000,"rent":90,"mv":"입주 협의","ft":"최근 내부수리로 아주 깨끗 · 평촌역 도보 10분","bd":["올수리"]},{"k":"공작부영","no":1463,"loc":"관양동","yr":1993,"hh":1710,"dong":"310동","area":"68/50","ex":50,"fl":"2/15층","dr":"남동향","dep":19000,"rent":20,"mv":"2027년 1월 입주 (협의 가능)","ft":"샷시 포함 올수리 · 깨끗하게 관리 잘된 집","bd":["올수리"]},{"k":"공작부영","no":1463,"loc":"관양동","yr":1993,"hh":1710,"dong":"303동","area":"51.46/37.85","ex":37.85,"fl":"중/10층","dr":"남동향","dep":15000,"rent":40,"mv":"2027년 2월 10일 협의가능","fee":"14만원","ft":"수리되어 아주 깨끗 · 남향집 · 평촌역 역세권 · 방2/욕실1 · 복도식 · 주차 692대(0.40)","bd":["올수리"]},{"k":"샛별한양1단지","no":22752,"loc":"비산동","yr":1993,"hh":1262,"dong":"105동","area":"57.45/42.61","ex":42.61,"fl":"3/15층","dr":"동향","dep":2000,"rent":100,"mv":"즉시 입주 가능(2026.12.28 협의)","fee":"17만원(정액)","opt":"에어컨·냉장고·세탁기·TV·가스렌지 등 사용 가능","ft":"집 상태 좋음 · 방2/욕실1 · 복도식 · 주차 521대(0.41)","bd":["즉시입주"]},{"k":"샛별한양1단지","no":22752,"loc":"비산동","yr":1993,"hh":1262,"dong":"107동","area":"56B/41","ex":41,"fl":"2/20층","dr":"동향","dep":2000,"rent":90,"mv":"2027년 1월 입주 협의","ft":"샷시 포함 올수리","bd":["올수리"]},{"k":"샛별한양1단지","no":22752,"loc":"비산동","yr":1993,"hh":1262,"dong":"106동","area":"56B/41","ex":41,"fl":"중/20층","dr":"남향","dep":5000,"rent":75,"mv":"2027년 2월 26일 입주 협의","ft":"수리되어 있고 남향","bd":["올수리"]},{"k":"샛별한양1단지","no":22752,"loc":"비산동","yr":1993,"hh":1262,"dong":"106동","area":"56B/41","ex":41,"fl":"1/20층","dr":"남향","dep":10000,"rent":50,"mv":"2027년 3월 입주","ft":"남향 · 내부 올수리 · 범계역 7분","bd":["올수리"]},{"k":"샛별한양2,3단지","no":1454,"loc":"비산동","yr":1993,"hh":1482,"dong":"208동","area":"78/59","ex":59,"fl":"저/15층","dr":"남향","dep":30000,"rent":75,"mv":"입주 협의","ft":"남향 · 수리 깨끗한 집 · 조용한 단지","bd":["올수리"]},{"k":"샛별한양2,3단지","no":1454,"loc":"비산동","yr":1993,"hh":1482,"dong":"304동","area":"54.14/41.26","ex":41.26,"fl":"중/15층","dr":"동향","dep":2000,"rent":95,"mv":"즉시입주 (12월 15일 이후 빠른 입주 원함)","fee":"17만원","ft":"특올수리 · 전망 굿 · 학교 근거리 · 생활·교통 편리 · 방2/욕실1 · 복도식 · 주차 1,051대(0.70)","bd":["즉시입주","올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"615동","area":"48/35","ex":35,"fl":"13/15층","dr":"남향","dep":3000,"rent":80,"mv":"입주 협의","ft":"올수리 · 범계역 도보 이용 (아실 제휴 링크 — 네이버 상세 없음)","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"605동","area":"58.6/42.61","ex":42.61,"fl":"12/15층","dr":"서향","dep":21000,"rent":30,"mv":"2027년 1월 14일 협의가능 (1월 11일 이후)","fee":"17만원(정액)","opt":"냉장고·에어컨 사용 가능","ft":"샷시 포함 수리됨 · 범계역 가까움 · 방2/욕실1 · 복도식 · 주차 1,815대(0.56)","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"601동","area":"48/35","ex":35,"fl":"1/12층","dr":"남향","dep":300,"rent":120,"mv":"단기임대 — 1개월 이상 협의가능","ft":"단기임대","bd":["단기임대"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"611동","area":"58/42","ex":42,"fl":"1/15층","dr":"남서향","dep":300,"rent":130,"mv":"단기임대 — 1개월 이상 협의가능","ft":"단기임대","bd":["단기임대"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"612동","area":"48/35","ex":35,"fl":"1/15층","dr":"남향","dep":10000,"rent":50,"mv":"2027년 3월 중순 이사","ft":"LH 계약 가능","bd":[]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"605동","area":"58/42","ex":42,"fl":"고/15층","dr":"남서향","dep":21000,"rent":30,"mv":"하시입주 가능 (협의)","ft":"범계역세권 · 내부수리 깨끗 · 전용 구조 좋음","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"616동","area":"71/49","ex":49,"fl":"9/20층","dr":"남향","dep":20000,"rent":90,"mv":"2027년 1월 초순 입주 (1/4 이후 협의, 전자계약 가능)","opt":"도배·장판 해줌","ft":"샷시 포함 올수리 · 범계역 가장 가까운 동 · 빠른입주 환영 · 여러 중개사 중복 등록","bd":["즉시입주","올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"616동","area":"71/49","ex":49,"fl":"14/20층","dr":"남동향","dep":10000,"rent":120,"mv":"2027년 2월 말 입주 협의","ft":"샷시 포함 올수리 · 로얄동·로얄층","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"616동","area":"71/49","ex":49,"fl":"13/20층","dr":"남동향","dep":27000,"rent":60,"mv":"2027년 3월 14일 확정","ft":"샤시 포함 특수리","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"616동","area":"71/49","ex":49,"fl":"중/20층","dr":"남향","dep":28000,"rent":50,"mv":"이사일 협의 가능","ft":"전체 샷시 포함 올수리","bd":["올수리"]},{"k":"은하수,샛별5,6단지","no":1992,"loc":"비산동","yr":1992,"hh":3227,"dong":"606동","area":"71/49","ex":49,"fl":"2/20층","dr":"남향","dep":3000,"rent":140,"mv":"빠른 입주 가능","ft":"샷시까지 수리 · 오래 거주 가능","bd":["즉시입주","올수리"]},{"k":"한가람신라","no":1464,"loc":"관양동","yr":1992,"hh":1068,"dong":"402동","area":"49.97/38.33","ex":38.33,"fl":"저/15층","dr":"남향","dep":4000,"rent":75,"mv":"2027년 2월 말 입주","ft":"샷시 포함 올수리 · 쾌적한 남향","bd":["올수리"]},{"k":"한가람신라","no":1464,"loc":"관양동","yr":1992,"hh":1068,"dong":"402동","area":"49.97/38.33","ex":38.33,"fl":"중/15층","dr":"남향","dep":1000,"rent":90,"mv":"즉시입주 협의가능","fee":"15만원","ft":"전망 최고 · 수리 깨끗 · 방2/욕실1 · 복도식 · 주차 338대(0.31) · 집주인 매물","bd":["즉시입주","올수리"]},{"k":"한가람신라","no":1464,"loc":"관양동","yr":1992,"hh":1068,"dong":"403동","area":"57/42","ex":42,"fl":"3/15층","dr":"남동향","dep":3000,"rent":100,"mv":"2027년 1월 말경 협의","ft":"전체 특올수리","bd":["올수리"]},{"k":"한가람신라","no":1464,"loc":"관양동","yr":1992,"hh":1068,"dong":"402동","area":"49/38","ex":38,"fl":"고/15층","dr":"남향","dep":18000,"rent":30,"mv":"입주 협의","ft":"수리되어 깨끗함 · 조망권 최고 · 층수 좋음 · 여러 중개사(아실·부동산뱅크) 중복 등록","bd":["올수리"]},{"k":"한가람신라","no":1464,"loc":"관양동","yr":1992,"hh":1068,"dong":"409동","area":"52/38","ex":38,"fl":"22/23층","dr":"북동향","dep":6000,"rent":50,"mv":"2027년 1월 15일 퇴거 후 수리 후 입주 협의","ft":"1/15 퇴거 예정 · 도배·장판·조명·페인트 수리 후 입주 협의","bd":[]},{"k":"초원7단지부영","no":2595,"loc":"평촌동","yr":1992,"hh":1743,"dong":"709동","area":"51/37","ex":37,"fl":"1/14층","dr":"남서향","dep":16000,"rent":45,"mv":"2027년 3월 중순~3월 이사 협의","ft":"샷시 포함 올수리 · 역세권 · 앞이 트인 동 · 보증금 조정 가능 · 붙박이장 설치 · 평촌초 역세권 · 중개사 3건 중복 등록","bd":["올수리"]},{"k":"초원7단지부영","no":2595,"loc":"평촌동","yr":1992,"hh":1743,"dong":"702동","area":"51/37","ex":37,"fl":"7/15층","dr":"남향","dep":2000,"rent":95,"mv":"입주 협의","ft":"","bd":[]},{"k":"초원7단지부영","no":2595,"loc":"평촌동","yr":1992,"hh":1743,"dong":"702동","area":"51.81/37.85","ex":37.85,"fl":"고/15층","dr":"남향","dep":3000,"rent":90,"mv":"즉시입주 협의가능","fee":"12만원","opt":"에어컨 있음","ft":"샷시 포함 올수리 · 빠른입주 · 평촌역 가까운 남향동(도보 3~4분) · 방1/욕실1 · 복도식 · 주차 719대(0.41) · 반려동물 불가 · 공동수도배관·승강기 교체 · 집주인 매물","bd":["즉시입주","올수리"]},{"k":"관악(성원)","no":1985,"loc":"비산동","yr":1992,"hh":790,"dong":"303동","area":"51A/33.73","ex":33.73,"fl":"8/10층","dr":"남동향","dep":3000,"rent":95,"mv":"즉시입주","fee":"15만원","opt":"에어컨 · 붙박이장","ft":"단기임대 가능 · 샷시 포함 특올수리 · 탄성코트 · 채광·전망 양호 · 방1/욕실1 · 복도식 · 주차 235대(0.29)","bd":["즉시입주","단기임대","올수리"]},{"k":"한미","no":1977,"loc":"관양동","yr":1986,"hh":220,"dong":"C동","area":"57.74/43.74","ex":43.74,"fl":"4/5층","dr":"남동향","dep":16000,"rent":20,"mv":"2027년 1월 25일","fee":"4만 5,000원","ft":"인덕원역세권 저층 아파트 · 도배 해준다고 함 · 학의천변 인접 · 방2/욕실1 · 계단식 · 개별난방(도시가스) · 역까지 9분 · 220세대 소형 단지","bd":[]},{"k":"한가람세경","no":3286,"loc":"관양동","yr":1996,"hh":1292,"dong":"507동","area":"64/49","ex":49,"fl":"저/15층","dr":"남향","dep":23000,"rent":45,"mv":"2027년 3월 31일 입주","ft":"수리되어 깨끗함 · 1층 아님","bd":["올수리"]},{"k":"한가람세경","no":3286,"loc":"관양동","yr":1996,"hh":1292,"dong":"506동","area":"64.06/49.68","ex":49.68,"fl":"고/15층","dr":"남향","dep":25000,"rent":50,"mv":"2026년 12월 30일 협의가능 (조율 가능)","fee":"15만원","ft":"투룸 · 로얄층·로얄동 · 남향 · 거실확장 · 샷시 포함 올수리 · 4호선 범계역 도보 · 평촌공원 인접 · 범계역·평촌역 더블 역세권 반전세 · 방2/욕실1 · 복도식 · 주차 766대(0.59) · 집주인 매물","bd":["올수리"]},{"k":"한가람세경","no":3286,"loc":"관양동","yr":1996,"hh":1292,"dong":"501동","area":"66/51","ex":51,"fl":"고/10층","dr":"남향","dep":20000,"rent":100,"mv":"2027년 3월 초","ft":"샷시 포함 올수리 후 첫입주","bd":["올수리"]},{"k":"무궁화건영","no":1470,"loc":"호계동","yr":1992,"hh":468,"dong":"706동","area":"66.69/53.58","ex":53.58,"fl":"저/14층","dr":"남동향","dep":35000,"rent":40,"mv":"2027년 2월 하순 협의가능","fee":"21만원","ft":"동간거리 넓고 트인 동 · 샷시 포함 전체 특올수리 · 중문 · 별도 세대창고 · 방2/욕실1 · 융자금 없음 · 복도식 · 주차 269대(0.57) · 집주인 매물","bd":["올수리"]},{"k":"무궁화태영","no":1476,"loc":"호계동","yr":1992,"hh":654,"dong":"605동","area":"80/59","ex":59,"fl":"6/10층","dr":"동향","dep":30000,"rent":50,"mv":"입주 협의 / 2월 입주","ft":"상태 양호 · 앞이 트인 동 · 신혼집 추천 · 깨끗한 집 · 신기중 학군 · 평촌학원가 도보 가능 · 여러 중개사·협회 중복 등록","bd":[]},{"k":"무궁화태영","no":1476,"loc":"호계동","yr":1992,"hh":654,"dong":"609동","area":"80.3/59.76","ex":59.76,"fl":"7/10층","dr":"남향","dep":35000,"rent":30,"mv":"즉시입주 협의가능 / 빠른 입주가능","fee":"20만원(정액)","ft":"샷시 교체됨 · 상태 깨끗 · 도배·장판 해줌 · 햇살 좋은 남향 · 주인거주 · 앞이 트인 동 · 방3/욕실1 · 계단식 · 주차 405대(0.61) · 신기초·중 · 중개사 2곳 중복","bd":["즉시입주","올수리"]},{"k":"무궁화태영","no":1476,"loc":"호계동","yr":1992,"hh":654,"dong":"609동","area":"80/59","ex":59,"fl":"2/10층","dr":"남향","dep":5000,"rent":160,"mv":"입주 협의","opt":"식세기·인덕션·냉장고·붙박이장·세탁기·건조기 등 풀옵션","ft":"수리된 집 · 방2 · 샷시 포함 올수리 · 풍부한 옵션 · 중개사 2건 중복","bd":["올수리"]},{"k":"무궁화태영","no":1476,"loc":"호계동","yr":1992,"hh":654,"dong":"605동","area":"80/59","ex":59,"fl":"중/10층","dr":"남동향","dep":30000,"rent":50,"mv":"2027년 2월 중순 입주","ft":"햇살 좋은 트인 뷰 · 일부 수리 · 깨끗 · 평촌학원가 도보","bd":[]},{"k":"무궁화태영","no":1476,"loc":"호계동","yr":1992,"hh":654,"dong":"609동","area":"80/59","ex":59,"fl":"저/10층","dr":"남향","dep":27000,"rent":40,"mv":"입주 협의","ft":"1년 전 화장실·싱크대 수리 · 내부 깨끗 · 평촌학원가 도보 가능","bd":[]},{"k":"공작럭키","no":1460,"loc":"관양동","yr":1993,"hh":766,"dong":"504동","area":"67.18/49.8","ex":49.8,"fl":"고/15층","dr":"남서향","dep":20000,"rent":50,"mv":"빠른 입주 가능 (2027년 1월 초순 협의가능)","fee":"21만원","ft":"쾌적한 단지 · 광역버스 교통 편리 · 방2/욕실1 · 융자금 없음 · 복도식 · 주차 350대(0.40) · 신발장·싱크대·경비원·비디오폰·인터폰·엘리베이터·베란다 · 집주인 매물","bd":["즉시입주"]},{"k":"은하수(벽산)","no":1467,"loc":"비산동","yr":1992,"hh":620,"dong":"209동","area":"69.61/55.65","ex":55.65,"fl":"3/17층","dr":"남동향","dep":5000,"rent":150,"mv":"2027년 2월 10일 협의가능 (2월 중순 후)","fee":"20만 4,000원","ft":"깨끗함 · 초중고 가까움 · 방2/욕실1 · 계단식 · 주차 410대(0.66) · 역까지 6분","bd":[]},{"k":"호계금호","no":8812,"loc":"호계동","yr":2001,"hh":136,"dong":"1동","area":"72.75/46.02","ex":46.02,"fl":"고/16층","dr":"남서향","dep":2000,"rent":80,"mv":"2027년 2월 1일 확정 (2월 초순)","fee":"7만원(정액)","opt":"붙박이장","ft":"넓은 방 · 넉넉한 주차(1.01대/세대) · 범계역 도보 가능 · 초등·중학교 인접 · 방1/욕실1 · 융자금 없음 · 계단식 · 개별난방(도시가스) · 신발장·싱크대·가스렌지·경비원·엘리베이터·베란다 · 나홀로 1동 136세대 · 집주인 매물","bd":[]},{"k":"평촌트리지아","no":142558,"loc":"호계동","yr":2024,"hh":2417,"dong":"305동","area":"83.89/59.99","ex":59.99,"fl":"중/29층","dr":"남서향","dep":45000,"rent":60,"mv":"2027년 3월 중순 협의가능","fee":"25만원","ft":"교통 이용 편리한 동 · 햇살 잘 들어오는 남서향 · 풀에어컨 · 중문 · 방3/욕실2 · 계단식 · 주차 3,051대(1.26) · 집주인 매물","bd":["신축"]},{"k":"평촌트리지아","no":142558,"loc":"호계동","yr":2024,"hh":2417,"dong":"108동","area":"101/74","ex":74,"fl":"고/31층","dr":"남향","dep":60000,"rent":50,"mv":"입주 협의","ft":"전실 에어컨 · 탁 트인 뷰 · 채광 좋음 · 관리 잘된 집","bd":["신축"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"101동","area":"86A/59","ex":59,"fl":"고/31층","dr":"남서향","dep":30000,"rent":180,"mv":"입주 협의","ft":"교통 이용 편리한 동 · 햇살 잘 들어오는 남서향 · 풀에어컨 · 중문","bd":["신축"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"101동","area":"86.77/59.97","ex":59.97,"fl":"중/31층","dr":"남서향","dep":30000,"rent":180,"mv":"즉시입주 협의가능","fee":"30만원(정액)","opt":"에어컨 4대","ft":"빠른입주가능한 신축 · 전망 좋은 동 · 방3/욕실2 · 계단식 · 주차 1,439대(1.42) · 역까지 8분 · 집주인 매물","bd":["신축","즉시입주"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"102동","area":"114/84","ex":84,"fl":"고/31층","dr":"남서향","dep":50000,"rent":230,"mv":"2027년 4월 중순~5월 초 협의","ft":"신축","bd":["신축"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"101동","area":"86A/59","ex":59,"fl":"고/31층","dr":"남서향","dep":30000,"rent":185,"mv":"즉시입주 가능 (빠른입주)","opt":"에어컨 4대","ft":"빠른입주가능한 신축 · 전망 좋은 동","bd":["신축","즉시입주"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"103동","area":"103B/74","ex":74,"fl":"고/31층","dr":"남동향","dep":70000,"rent":70,"mv":"입주 협의","ft":"반전세 · 범계초·역세권 · 풀옵션 · 채광 좋음 · 집주인 매물","bd":["신축"]},{"k":"아크로베스티뉴","no":175697,"loc":"호계동","yr":2025,"hh":1011,"dong":"101동","area":"86A/59","ex":59,"fl":"고/31층","dr":"남향","dep":30000,"rent":180,"mv":"2027년 2월 입주 협의","ft":"범계역 가장 가까운 신축 단지 · 조합원 옵션 · 최근 하락(조정) 매물","bd":["신축"]},{"k":"비산한신더휴(주상복합)","no":141825,"loc":"비산동","yr":2023,"hh":230,"dong":"102동","area":"80.52/62.01","ex":62.01,"fl":"중/25층","dr":"남서향","dep":10000,"rent":170,"mv":"2027년 3월 31일 협의가능","fee":"20만원","opt":"에어컨 4대 · 인덕션","ft":"신축 · 뻥뷰 · 버스정류장 단지 앞 · 이마트 5분 거리 · 방3/욕실2 · 계단식 · 주차 290대(1.26) · 비산1동행정복지센터 맞은편 · 230세대 소형 단지 · 집주인 매물","bd":["신축"]},{"k":"부림","no":16152,"loc":"관양동","yr":1982,"hh":40,"dong":"1동","area":"60/43","ex":43,"fl":"3/5층","dr":"남향","dep":3000,"rent":75,"mv":"2027년 2월 8일 입주가능","ft":"나홀로 1동 40세대","bd":[]},{"k":"부림","no":16152,"loc":"관양동","yr":1982,"hh":40,"dong":"1동","area":"60.14/43.59","ex":43.59,"fl":"5/5층","dr":"남향","dep":3000,"rent":80,"mv":"즉시입주 협의가능","fee":"5만원(정액)","opt":"풀옵션(에어컨·세탁기·냉장고·인덕션·전자렌지·붙박이장·소파·식탁)","ft":"인덕원역 도보 6분 · 남향 채광 좋음 · 수리되어 있는 풀옵션 투룸 · 앞뒤 베란다 · 방2/욕실1 · 계단식 · 개별난방(도시가스) · 엘리베이터 없음 · 지상·주변 공영주차장 · 평촌 지식산업센터 도보 · 나홀로 1동 40세대 · 집주인 매물","bd":["즉시입주","올수리"]},{"k":"평촌자이아이파크","no":124780,"loc":"비산동","yr":2021,"hh":2737,"dong":"105동","area":"69.42/49.96","ex":49.96,"fl":"저/28층","dr":"남동향","dep":10000,"rent":180,"mv":"2027년 2월 25일 협의가능 (2월 말)","fee":"18만원","ft":"관리 굿 · 막힘없는 예쁜 뷰 · 에어컨 2대 · 폴리싱 타일 · 입구동 · 주인거주로 깨끗 관리 · 방2/욕실1 · 계단식 · 주차 3,422대(1.25) · 신발장·싱크대·인덕션레인지 · 중개사 2곳 중복 등록","bd":["신축"]},{"k":"평촌자이아이파크","no":124780,"loc":"비산동","yr":2021,"hh":2737,"dong":"107동","area":"83A/59","ex":59,"fl":"고/26층","dr":"남동향","dep":10000,"rent":200,"mv":"2027년 3월 협의입주","opt":"조합옵션 · 에어컨 2대 · 중문 · 인덕션 · 오븐 등","ft":"귀한 월세 · 신축","bd":["신축"]},{"k":"평촌자이아이파크","no":124780,"loc":"비산동","yr":2021,"hh":2737,"dong":"118동","area":"99B/75","ex":75,"fl":"고/29층","dr":"남서향","dep":20000,"rent":180,"mv":"2027년 2월 중순 입주협의","ft":"중문 · 주인거주 깨끗 관리 · 초·중학교 가까움 · 조용한 숲세권 · 집주인 매물","bd":["신축"]},{"k":"비산수풀채(민간임대·도시형)","no":144725,"loc":"비산동","yr":2022,"hh":143,"dong":"1동","area":"38.86/24.13","ex":24.13,"fl":"중/15층","dr":"남서향","dep":1000,"rent":82,"mv":"2026년 12월 하순 협의가능","fee":"15만원(정액)","opt":"냉장고·세탁기·건조기·천장에어컨·전자레인지·식탁·붙박이장·샤워부스","ft":"신축 4년 1.5룸 풀옵션 · 전입신고 가능 · 주차 편함 · 방1/욕실1 · 복도식 · 주차 109대(0.76) · 역까지 16분 · 안양역·범계역 이용 편리 · 도시형 생활주택(민간임대) · 월세 820,200원 + 관리비 150,000원 · 집주인 매물","bd":["신축"]},{"k":"비산수풀채(민간임대·도시형)","no":144725,"loc":"비산동","yr":2022,"hh":143,"dong":"1동","area":"38A/24","ex":24,"fl":"층·향 미상","dr":"","dep":1000,"rent":85,"mv":"2026년 12월 말~2027년 1월 초·말 협의","fee":"15만원(정액)","ft":"신축 4년 1.5룸 풀옵션 · 애완동물 사절 조건 다수 · 도시형 생활주택(민간임대)","bd":["신축"]},{"k":"비산수풀채(민간임대·도시형)","no":144725,"loc":"비산동","yr":2022,"hh":143,"dong":"1동","area":"38A/24","ex":24,"fl":"층·향 미상","dr":"","dep":1000,"rent":86,"mv":"2026년 12월 말~2027년 1월 초·말 협의","fee":"15만원(정액)","ft":"신축 4년 1.5룸 풀옵션 · 애완동물 사절 조건 다수 · 도시형 생활주택(민간임대) · 동일 단지 1,000/82~86 총 15건","bd":["신축"]}];
+
+(function () {
+  'use strict';
+  var BADGE_CLASS = { '즉시입주': 'b-move', '단기임대': 'b-short', '올수리': 'b-repair', '신축': 'b-new' };
+  var RANGES = {
+    all: function () { return true; },
+    le5000: function (l) { return l.dep <= 5000; },
+    mid1: function (l) { return l.dep > 5000 && l.dep <= 15000; },
+    mid2: function (l) { return l.dep > 15000 && l.dep < 30000; },
+    ge30000: function (l) { return l.dep >= 30000; },
+    small: function (l) { return isSmall(l); }
+  };
+  var state = { range: 'all', feats: [], q: '', sort: 'rent-asc' };
+
+  var listEl = document.getElementById('list');
+  var emptyEl = document.getElementById('empty');
+  var summaryEl = document.getElementById('summary');
+  var qEl = document.getElementById('q');
+  var clearQEl = document.getElementById('clearQ');
+  var sortEl = document.getElementById('sort');
+  var topEl = document.getElementById('top');
+  var tabEls = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var chipEls = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+
+  function isSmall(l) { return l.ex <= 45 || l.hh <= 300; }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fmtDep(v) {
+    if (v >= 10000) {
+      var eok = Math.floor(v / 10000), man = v % 10000;
+      return man ? eok + '억 ' + man.toLocaleString() + '만' : eok + '억';
+    }
+    return v.toLocaleString() + '만';
+  }
+  function fmtRent(v) { return v.toLocaleString() + '만'; }
+  function haystack(l) {
+    return [l.k, l.dong, l.loc, l.fl, l.dr, l.area, l.ex + '㎡', l.ft, l.opt || '', l.mv,
+            (l.bd || []).join(' '), fmtDep(l.dep), fmtRent(l.rent), l.rtxt || ''].join(' ').toLowerCase();
+  }
+  DATA.forEach(function (l) { l._hay = haystack(l); });
+
+  function matches(l) {
+    if (!RANGES[state.range](l)) return false;
+    for (var i = 0; i < state.feats.length; i++) {
+      if ((l.bd || []).indexOf(state.feats[i]) === -1) return false;
+    }
+    var q = state.q.trim().toLowerCase();
+    if (q) {
+      var tokens = q.split(/\s+/);
+      for (var t = 0; t < tokens.length; t++) {
+        if (l._hay.indexOf(tokens[t]) === -1) return false;
+      }
+    }
+    return true;
+  }
+
+  function sortList(arr) {
+    var s = state.sort;
+    return arr.slice().sort(function (a, b) {
+      if (s === 'dep-asc') return (a.dep - b.dep) || (a.rent - b.rent) || (a.ex - b.ex);
+      if (s === 'area-desc') return (b.ex - a.ex) || (a.dep - b.dep) || (a.rent - b.rent);
+      if (s === 'area-asc') return (a.ex - b.ex) || (a.dep - b.dep) || (a.rent - b.rent);
+      return (a.rent - b.rent) || (a.dep - b.dep) || (a.ex - b.ex);
+    });
+  }
+
+  function cardHtml(l) {
+    var smTag = '';
+    if (isSmall(l)) {
+      var label = l.hh <= 300 ? (l.hh <= 100 ? '나홀로 단지' : '소형 단지') : '소형 평수';
+      smTag = '<span class="tag">' + label + '</span>';
+    }
+    var specs = '<span class="spec">공급/전용 <b>' + esc(l.area) + '㎡</b></span>';
+    if (l.fl) specs += '<span class="spec">' + esc(l.fl) + '</span>';
+    if (l.dr) specs += '<span class="spec">' + esc(l.dr) + '</span>';
+    var bdg = (l.bd || []).map(function (b) {
+      return '<span class="badge ' + (BADGE_CLASS[b] || '') + '">' + esc(b) + '</span>';
+    }).join('');
+    var rows = '<div><dt>입주</dt><dd>' + esc(l.mv || '협의') + '</dd></div>';
+    if (l.fee) rows += '<div><dt>관리비</dt><dd>' + esc(l.fee) + '</dd></div>';
+    if (l.opt) rows += '<div><dt>옵션</dt><dd>' + esc(l.opt) + '</dd></div>';
+    if (l.ft) rows += '<div><dt>특징</dt><dd>' + esc(l.ft) + '</dd></div>';
+    var url = 'https://new.land.naver.com/complexes/' + l.no + '?a=APT:ABYG:JGC&b=B2&e=RETAIL';
+    var rentText = l.rtxt ? esc(l.rtxt) : fmtRent(l.rent);
+    return '<article class="card">' +
+      '<div class="card-head"><div><h2 class="cname">' + esc(l.k) + '</h2>' +
+      '<p class="cmeta">' + esc(l.dong) + ' · ' + esc(l.loc) + ' · ' + l.yr + '년 · ' + l.hh.toLocaleString() + '세대</p></div>' +
+      smTag + '</div>' +
+      '<div class="specs">' + specs + '</div>' +
+      '<div class="price">' +
+        '<div class="pitem"><span>보증금</span><b>' + fmtDep(l.dep) + '</b></div>' +
+        '<div class="psep">/</div>' +
+        '<div class="pitem"><span>월세</span><b class="rent">' + rentText + '</b></div>' +
+      '</div>' +
+      (bdg ? '<div class="badges">' + bdg + '</div>' : '') +
+      '<dl class="rows">' + rows + '</dl>' +
+      '<a class="naver" href="' + url + '" target="_blank" rel="noopener noreferrer">네이버페이 부동산 보기 <span aria-hidden="true">↗</span></a>' +
+      '</article>';
+  }
+
+  function render() {
+    var matched = DATA.filter(matches);
+    var sorted = sortList(matched);
+    var html = '';
+    for (var i = 0; i < sorted.length; i++) html += cardHtml(sorted[i]);
+    listEl.innerHTML = html;
+    emptyEl.hidden = sorted.length !== 0;
+    var sum = '전체 <strong>' + DATA.length + '</strong>건 중 <strong>' + sorted.length + '</strong>건 표시';
+    if (state.range === 'small') sum += '<span class="hint">소형·나홀로 기준: 전용 45㎡ 이하 또는 300세대 이하</span>';
+    summaryEl.innerHTML = sum;
+  }
+
+  function setCounts() {
+    var counts = { all: DATA.length, le5000: 0, mid1: 0, mid2: 0, ge30000: 0, small: 0 };
+    var badgeCounts = { '즉시입주': 0, '단기임대': 0, '올수리': 0, '신축': 0 };
+    DATA.forEach(function (l) {
+      Object.keys(RANGES).forEach(function (k) { if (k !== 'all' && RANGES[k](l)) counts[k]++; });
+      (l.bd || []).forEach(function (b) { if (badgeCounts[b] !== undefined) badgeCounts[b]++; });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
+      var key = el.getAttribute('data-count');
+      el.textContent = counts[key] !== undefined ? counts[key] : (badgeCounts[key] || 0);
+    });
+  }
+
+  function setRange(range) {
+    state.range = range;
+    tabEls.forEach(function (t) {
+      var on = t.getAttribute('data-range') === range;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    render();
+  }
+
+  function resetAll() {
+    state.range = 'all';
+    state.feats = [];
+    state.q = '';
+    state.sort = 'rent-asc';
+    qEl.value = '';
+    sortEl.value = 'rent-asc';
+    clearQEl.hidden = true;
+    tabEls.forEach(function (t) {
+      var on = t.getAttribute('data-range') === 'all';
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    chipEls.forEach(function (c) {
+      c.classList.remove('is-active');
+      c.setAttribute('aria-pressed', 'false');
+    });
+    render();
+  }
+
+  tabEls.forEach(function (t) {
+    t.addEventListener('click', function () { setRange(t.getAttribute('data-range')); });
+  });
+  chipEls.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.getAttribute('data-feat');
+      var idx = state.feats.indexOf(f);
+      if (idx === -1) state.feats.push(f); else state.feats.splice(idx, 1);
+      var on = idx === -1;
+      c.classList.toggle('is-active', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      render();
+    });
+  });
+  qEl.addEventListener('input', function () {
+    state.q = qEl.value;
+    clearQEl.hidden = !state.q;
+    render();
+  });
+  clearQEl.addEventListener('click', function () {
+    qEl.value = '';
+    state.q = '';
+    clearQEl.hidden = true;
+    render();
+    qEl.focus();
+  });
+  sortEl.addEventListener('change', function () { state.sort = sortEl.value; render(); });
+  document.getElementById('resetAll').addEventListener('click', resetAll);
+  document.getElementById('emptyReset').addEventListener('click', resetAll);
+  topEl.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  window.addEventListener('scroll', function () {
+    topEl.hidden = window.scrollY < 600;
+  }, { passive: true });
+
+  setCounts();
+  render();
+})();
+</script>
+</body>
+</html>
