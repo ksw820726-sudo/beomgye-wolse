@@ -56,6 +56,10 @@ body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;
 .chip[data-feat="단기임대"].is-active{background:#eef0ff;border-color:#aab4f2;color:#3543b8}
 .chip[data-feat="올수리"].is-active{background:#fff3e0;border-color:#f0b26b;color:#9c4505}
 .chip[data-feat="신축"].is-active{background:#fdecef;border-color:#ee9fb1;color:#a8133a}
+.chip.chip-fresh{background:#eaf4fc;border-color:#a9d0ec;color:#0c5b93}
+.chip.chip-fresh .cnt{opacity:.72}
+.chip.chip-fresh.is-active{background:#1c6ea4;border-color:#1c6ea4;color:#fff;box-shadow:0 2px 8px rgba(28,110,164,.28)}
+.chip.chip-fresh.is-active .cnt{opacity:.92}
 .reset{flex:none;border:0;background:none;color:var(--sub);font-size:12.5px;text-decoration:underline;
   padding:6px 2px;cursor:pointer;font-family:inherit}
 .resultbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 2px 10px;flex-wrap:wrap}
@@ -143,6 +147,7 @@ body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;
 
     <div class="chips-row">
       <div class="chips" role="group" aria-label="특징 필터">
+        <button type="button" class="chip chip-fresh" data-feat="12/22 신규" aria-pressed="false">12/22 신규 <span class="cnt" data-count="12/22 신규"></span></button>
         <button type="button" class="chip" data-feat="즉시입주" aria-pressed="false">즉시입주 <span class="cnt" data-count="즉시입주"></span></button>
         <button type="button" class="chip" data-feat="단기임대" aria-pressed="false">단기임대 <span class="cnt" data-count="단기임대"></span></button>
         <button type="button" class="chip" data-feat="올수리" aria-pressed="false">올수리 <span class="cnt" data-count="올수리"></span></button>
@@ -173,7 +178,7 @@ body{margin:0;background:var(--bg);color:var(--ink);line-height:1.5;
 
   <footer class="foot">
     <p><b>기준</b> 2026-12-21 13시경 30개 단지 78건에, 2026-12-22 09시 50분경 네이버페이 부동산(new.land.naver.com)에서 확인한 신규·누락 17건(신규 8건 + 관양동 3개 단지 9건)을 더한 33개 단지 95건입니다. 매물별 확인일은 26.11.23~26.12.22로 다를 수 있고, 매물은 수시로 삭제되거나 가격이 변동될 수 있어요.</p>
-    <p><b>12/22 신규</b> 배지가 붙은 카드는 2026-12-22에 새로 추가된 매물입니다.</p>
+    <p><b>12/22 신규</b> 배지가 붙은 카드는 2026-12-22에 새로 추가된 매물입니다. 상단 <b>12/22 신규</b> 칩을 누르면 새로 추가된 매물만 모아 볼 수 있어요.</p>
     <p><b>소형·나홀로 단지</b> 전용면적 45㎡ 이하(소형 평수) 또는 세대수 300세대 이하(소형·나홀로 단지) 기준이며, 해당 매물에 표시했습니다.</p>
     <p><b>참고</b> 비산수풀채는 도시형 생활주택(민간임대), 부림 1동은 엘리베이터가 없는 계단식(5층)입니다. 「네이버페이 부동산 보기」를 누르면 해당 단지 페이지로 이동합니다.</p>
     <p>본 페이지는 정보 제공용이며 중개·계약의 당사자가 아닙니다.</p>
@@ -301,10 +306,10 @@ const DATA = [{"k":"목련3단지","no":3022,"loc":"호계동","yr":1992,"hh":90
 
   function setCounts() {
     var counts = { all: DATA.length, le5000: 0, mid1: 0, mid2: 0, ge30000: 0, small: 0 };
-    var badgeCounts = { '즉시입주': 0, '단기임대': 0, '올수리': 0, '신축': 0 };
+    var badgeCounts = {};
     DATA.forEach(function (l) {
       Object.keys(RANGES).forEach(function (k) { if (k !== 'all' && RANGES[k](l)) counts[k]++; });
-      (l.bd || []).forEach(function (b) { if (badgeCounts[b] !== undefined) badgeCounts[b]++; });
+      (l.bd || []).forEach(function (b) { badgeCounts[b] = (badgeCounts[b] || 0) + 1; });
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), function (el) {
       var key = el.getAttribute('data-count');
